@@ -1,0 +1,28 @@
+SmartCourier CLI example (sample data, capacity 40 kg)
+
+1. PARCELS SORTED
+  P007    4kg  High    due  2h  -> Bandra
+  P001    5kg  High    due  4h  -> Andheri
+  P010    9kg  High    due  5h  -> Thane
+  P004    8kg  High    due  6h  -> Powai
+  P006    7kg  Medium  due  8h  -> Chembur
+  P002   12kg  Medium  due 10h  -> Thane
+  P008   10kg  Medium  due 12h  -> Borivali
+  P009    6kg  Low     due 18h  -> Dadar
+  P003    3kg  Low     due 24h  -> Colaba
+  P005   15kg  Low     due 36h  -> Vashi
+
+2. 0/1 KNAPSACK
+  Selected: P001, P004, P006, P007, P009, P010
+  Total value 209 | weight 39 kg | unused 1 kg
+
+3. DIJKSTRA
+  Depot -> Vashi: 33 km via Depot -> Bandra -> Dadar -> Chembur -> Vashi
+
+4. NEAREST NEIGHBOUR TSP
+  Stop order: Depot -> Bandra -> Dadar -> Chembur -> Powai -> Andheri -> Thane -> Depot
+  Total distance: 95 km
+
+5. PERFORMANCE
+  Timings and charts are generated at runtime by `python main.py`. Measurements
+  vary by machine and load; no fixed benchmark results are represented here.
